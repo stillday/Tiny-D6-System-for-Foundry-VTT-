@@ -19,8 +19,8 @@
         }
       },
       "enableCorruption": {
-        "name": "Verderbheitsleiste aktivieren",
-        "hint": "Fügt auf dem Charakterbogen eine Leiste für Verderbheit hinzu."
+        "name": "Verderbtheitsleiste aktivieren",
+        "hint": "Fügt auf dem Charakterbogen eine Leiste für Verderbtheit hinzu."
       },
       "enableAdvancement": {
         "name": "Charakterentwicklung",
@@ -83,7 +83,7 @@
         }
       },
       "tiny-dungeon": {
-        "character": "CharaKter",
+        "character": "Charakter",
         "heritage": {
           "header": "Vermächtnis",
           "traits": "Merkmale des Vermächtnis",
@@ -112,10 +112,10 @@
       },
       "corruption": {
         "test": "Verderbtheitsprobe",
-        "header": "Verderbtheid",
+        "header": "Verderbtheit",
         "current": "Aktuell",
         "max": "Max:",
-        "increaseMax": "Schwellenwert für Verderbtheid erhöhen",
+        "increaseMax": "Schwellenwert für Verderbtheit erhöhen",
         "help": "Markiere ein Kästchen, wenn Du verdorben wirst. Entferne das Häkchen, wenn Du kuriert wirst."
       },
       "proficiencies": {
